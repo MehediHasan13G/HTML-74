@@ -1,0 +1,32 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+#menu{
+    width: 10%; height: 100vh; background-color: lightcoral; float: left;
+}
+
+ul{
+    text-decoration: none; text-align: center; 
+}
+ul li{
+    list-style: none;
+    text-decoration: none;
+    justify-content: space-between;
+    margin: 20px;
+}
+ul li a{
+    text-decoration: none;
+    
+}
+
+#ifrm{
+    width: 90%; 
+    height: 100vh; 
+    float: right;
+}
+iframe{
+    width: 100%;
+    height: 100vh;
+}
